@@ -50,7 +50,10 @@ related_industries:
   - Local Businesses
 source_urls:
   - https://rakosmediagroup.com
-last_updated: 2026-06-13
+  - https://rakosmediagroup.com/search-everywhere-framework-how-it-works/
+  - https://rakosmediagroup.com/knowledge/search-everywhere-framework/
+  - https://rakosmediagroup.com/seo-for-ai-search/
+last_updated: 2026-12-01
 ---
 
 # Search Everywhere Framework™
@@ -66,6 +69,13 @@ The framework is built around a simple idea:
 Businesses should not only try to rank in one place.
 
 They should become clear, consistent, useful, and retrievable everywhere buyers look for answers.
+
+## The Visibility Sequence
+
+Discovered → Referenced → Trusted → Chosen
+
+SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO) work together to help buyers discover a business, find it referenced in relevant answers, verify its credibility, and take the next step. The framework connects those efforts with local, social, and paid visibility where those channels support the buyer journey.
+
 
 ## Why It Matters
 

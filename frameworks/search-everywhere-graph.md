@@ -49,7 +49,8 @@ related_industries:
   - Local Businesses
 source_urls:
   - https://rakosmediagroup.com
-last_updated: 2026-06-13
+  - https://rakosmediagroup.com/knowledge-graph-engineering/
+last_updated: 2026-12-01
 ---
 
 # Search Everywhere Graph™

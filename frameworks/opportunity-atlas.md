@@ -50,7 +50,9 @@ related_industries:
   - Local Businesses
 source_urls:
   - https://rakosmediagroup.com
-last_updated: 2026-10-12
+  - https://rakosmediagroup.com/opportunity-atlas-framework/
+  - https://rakosmediagroup.com/knowledge/opportunity-atlas/
+last_updated: 2026-12-01
 ---
 
 # Opportunity Atlas™
@@ -66,6 +68,13 @@ Opportunity Atlas™ is not limited to SEO.
 It can support SEO, AI search optimization, knowledge graph engineering, Google Ads, paid media, website strategy, conversion strategy, ecommerce growth, AI consulting, AI agents, content planning, and broader digital marketing decisions.
 
 The goal is to understand where opportunity exists before deciding where to invest.
+
+## The Opportunity Atlas™ Sequence
+
+Research → Intent → Gaps → Growth Priorities
+
+The framework starts with evidence about demand, the market, and competitors. It then examines what buyers are trying to accomplish and where current offers, messaging, or visibility leave a gap. Those findings help Rakos Media Group decide which opportunities to pursue through website strategy, search, paid media, or conversion improvements. The ten sections below describe what the resulting Atlas covers.
+
 
 ## Why It Matters
 

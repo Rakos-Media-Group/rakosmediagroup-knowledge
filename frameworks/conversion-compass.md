@@ -57,7 +57,8 @@ related_industries:
 source_urls:
   - https://rakosmediagroup.com/
   - https://rakos.thrivecart.com/compass/
-last_updated: 2026-06-14
+  - https://rakosmediagroup.com/conversion-compass-2/
+last_updated: 2026-12-01
 ---
 
 # Conversion Compass™
